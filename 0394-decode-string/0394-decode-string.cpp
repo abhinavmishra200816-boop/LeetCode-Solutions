@@ -21,15 +21,12 @@ public:
                 }
 
                 st.pop();
-
                 string numStr = "";
-
                 while(!st.empty() && st.top().length() == 1 &&
                       isdigit(st.top()[0])) {
                     numStr = st.top() + numStr;
                     st.pop();
                 }
-
                 int num = stoi(numStr);
 
                 string repeat = "";
