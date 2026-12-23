@@ -20,7 +20,7 @@ public:
                     st.pop();
                 }
 
-                st.pop(); // remove [
+                st.pop();
 
                 string numStr = "";
 
